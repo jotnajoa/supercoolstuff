@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dog Name Trends</title>
+
+  <!-- Optional font used by the Intro headline -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Your styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app container">
+    <header class="topbar">
+      <nav class="tabs" role="tablist" aria-label="Sections">
+        <a href="#intro" class="tab is-active" data-page="intro" role="tab" aria-selected="true">Intro</a>
+        <a href="#trend" class="tab" data-page="trend" role="tab" aria-selected="false">Trend of dog names</a>
+        <a href="#masculinity" class="tab" data-page="masculinity" role="tab" aria-selected="false">Masculinity</a>
+        <a href="#neighborhoods" class="tab" data-page="neighborhoods" role="tab" aria-selected="false">Neighborhoods</a>
+      </nav>
+    </header>
+
+    <main id="view" tabindex="-1">
+      <!-- Intro -->
+      <section id="intro" class="page is-active" role="tabpanel" aria-labelledby="Intro">
+        <div class="intro-grid">
+          <figure class="intro-illustration" aria-hidden="true">
+            <svg viewBox="0 0 320 500" class="squiggle">
+              <path d="M45 402c56-68 66-36 96-74 28-36 47-26 63-80 18-59 46-62 93-64"
+                    fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" />
+              <path d="M90 112c30 90-12 120-36 154-27 39-39 70-13 118"
+                    fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round" />
+            </svg>
+          </figure>
+
+          <div class="intro-copy">
+            <h1 class="scribble-h1">Is there a trend of dog names? If any, what is it like?</h1>
+            <p class="intro-sub">This project explores how dog names change over time and across the city.</p>
+          </div>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="chips">
+          <a class="chip" href="https://data.cityofnewyork.us/" target="_blank" rel="noopener">NYC open data</a>
+          <a class="chip" href="https://www.newschool.edu/parsons/" target="_blank" rel="noopener">Parsons</a>
+          <a class="chip" href="#" onclick="return false;">Soonk's class</a>
+        </div>
+      </section>
+
+      <!-- Trend of dog names -->
+      <section id="trend" class="page" role="tabpanel" aria-labelledby="Trend of dog names">
+        <div class="page-pad">
+          <h2>Trend of dog names</h2>
+          <p>Line chart of top names over time.</p>
+          <!-- D3 will render here -->
+          <div id="trend-chart" class="chart-host" aria-label="Trend chart area"></div>
+        </div>
+      </section>
+
+      <!-- Masculinity -->
+      <section id="masculinity" class="page" role="tabpanel" aria-labelledby="Masculinity">
+        <div class="page-pad">
+          <h2>Masculinity</h2>
+          <p>Placeholder content. Add your visualization or narrative.</p>
+        </div>
+      </section>
+
+      <!-- Neighborhoods -->
+      <section id="neighborhoods" class="page" role="tabpanel" aria-labelledby="Neighborhoods">
+        <div class="page-pad">
+          <h2>Neighborhoods</h2>
+          <p>Placeholder content. Add your map or small multiples here.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- D3 library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+
+  <!-- Your app logic -->
+  <script src="script.js"></script>
+</body>
+</html>
